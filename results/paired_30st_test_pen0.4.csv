@@ -1,0 +1,3 @@
+label,rule,n_days,mean_diff_pp,ci_low,ci_high,agent_better_days
+vs tuned rule at matched moves,low0.2_high0.85,10,0.15438896675070848,0.08123462554654617,0.2372671385074799,0
+vs hand-set rule,low0.2_high0.8,10,0.15948575350719194,0.08756633490411529,0.24064810092764816,0

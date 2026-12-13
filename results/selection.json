@@ -1,0 +1,64 @@
+{
+  "n_stations": 30,
+  "chosen_penalty": 0.7,
+  "rule": "lowest validation unmet rate among penalties whose mean validation bikes moved <= the hand-set threshold rule's",
+  "hand_set_val_bikes_moved": 1625.0,
+  "budget_met": true,
+  "val_table": [
+    {
+      "move_penalty": 0.05,
+      "n_seeds": 3,
+      "unmet_rate_mean": 0.011957541137351863,
+      "unmet_rate_std": 0.00020386473188197367,
+      "bikes_moved_mean": 3946.6666666666665,
+      "bikes_moved_std": 423.359579238894,
+      "noop_share_mean": 0.08641975308641975
+    },
+    {
+      "move_penalty": 0.1,
+      "n_seeds": 3,
+      "unmet_rate_mean": 0.012061272629095973,
+      "unmet_rate_std": 0.00027197188186912734,
+      "bikes_moved_mean": 3315.0,
+      "bikes_moved_std": 786.7178655655406,
+      "noop_share_mean": 0.23263888888888892
+    },
+    {
+      "move_penalty": 0.2,
+      "n_seeds": 3,
+      "unmet_rate_mean": 0.01231989086878677,
+      "unmet_rate_std": 0.00045361746966639054,
+      "bikes_moved_mean": 2440.0,
+      "bikes_moved_std": 308.05843601498725,
+      "noop_share_mean": 0.4351851851851852
+    },
+    {
+      "move_penalty": 0.4,
+      "n_seeds": 3,
+      "unmet_rate_mean": 0.012930911984539745,
+      "unmet_rate_std": 0.00034488547353211143,
+      "bikes_moved_mean": 1648.3333333333333,
+      "bikes_moved_std": 7.637626158259758,
+      "noop_share_mean": 0.6184413580246914
+    },
+    {
+      "move_penalty": 0.7,
+      "n_seeds": 3,
+      "unmet_rate_mean": 0.01377497371188223,
+      "unmet_rate_std": 0.0003914095262808471,
+      "bikes_moved_mean": 853.3333333333334,
+      "bikes_moved_std": 119.30353445448853,
+      "noop_share_mean": 0.8024691358024691
+    },
+    {
+      "move_penalty": 1.0,
+      "n_seeds": 3,
+      "unmet_rate_mean": 0.015427572683093188,
+      "unmet_rate_std": 0.0007322208776911923,
+      "bikes_moved_mean": 318.3333333333333,
+      "bikes_moved_std": 168.54771826795323,
+      "noop_share_mean": 0.9263117283950617
+    }
+  ],
+  "chosen_at": "2026-12-07T13:56:11"
+}

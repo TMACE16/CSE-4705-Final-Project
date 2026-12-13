@@ -1,0 +1,11 @@
+# Install PyTorch separately from pytorch.org (pick the build for your machine;
+# the RTX 5070 Ti needs a current CUDA build). Everything else:
+numpy
+pandas
+pyarrow
+matplotlib
+requests
+meteostat
+gymnasium
+jupyter
+ipykernel

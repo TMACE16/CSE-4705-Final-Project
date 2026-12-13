@@ -1,0 +1,71 @@
+﻿=== start 2026-12-07T16:38:23
+Using device: cuda
+
+DQN: 30 stations, features=full, move penalty 0.4, select by val_reward, seed 3
+    ep   100  eps 0.95  val unmet 0.0127  val reward/day -45.04  moved 2670
+    ep   200  eps 0.89  val unmet 0.0129  val reward/day -49.73  moved 3625
+    ep   300  eps 0.84  val unmet 0.0132  val reward/day -50.06  moved 3525
+    ep   400  eps 0.79  val unmet 0.0127  val reward/day -46.22  moved 2955
+    ep   500  eps 0.74  val unmet 0.0134  val reward/day -49.71  moved 3310
+    ep   600  eps 0.68  val unmet 0.0140  val reward/day -50.73  moved 3190
+    ep   700  eps 0.63  val unmet 0.0136  val reward/day -48.83  moved 3030
+    ep   800  eps 0.58  val unmet 0.0144  val reward/day -43.02  moved 1235
+    ep   900  eps 0.53  val unmet 0.0138  val reward/day -51.29  moved 3425
+    ep  1000  eps 0.47  val unmet 0.0137  val reward/day -45.06  moved 2125
+    ep  1100  eps 0.42  val unmet 0.0136  val reward/day -48.81  moved 3015
+    ep  1200  eps 0.37  val unmet 0.0134  val reward/day -47.78  moved 2905
+    ep  1300  eps 0.31  val unmet 0.0133  val reward/day -48.57  moved 3135
+    ep  1400  eps 0.26  val unmet 0.0130  val reward/day -47.64  moved 3075
+    ep  1500  eps 0.21  val unmet 0.0135  val reward/day -43.46  moved 1880
+    ep  1600  eps 0.16  val unmet 0.0126  val reward/day -42.59  moved 2200
+    ep  1700  eps 0.10  val unmet 0.0127  val reward/day -47.77  moved 3290
+    ep  1800  eps 0.05  val unmet 0.0137  val reward/day -48.79  moved 2950
+    ep  1900  eps 0.05  val unmet 0.0136  val reward/day -43.53  moved 1820
+    ep  2000  eps 0.05  val unmet 0.0137  val reward/day -48.01  moved 2745
+    ep  2100  eps 0.05  val unmet 0.0133  val reward/day -40.44  moved 1280
+    ep  2200  eps 0.05  val unmet 0.0139  val reward/day -43.00  moved 1495
+    ep  2300  eps 0.05  val unmet 0.0125  val reward/day -45.38  moved 2895
+    ep  2400  eps 0.05  val unmet 0.0131  val reward/day -45.16  moved 2475
+    ep  2500  eps 0.05  val unmet 0.0128  val reward/day -44.86  moved 2600
+    ep  2600  eps 0.05  val unmet 0.0141  val reward/day -41.86  moved 1130
+    ep  2700  eps 0.05  val unmet 0.0129  val reward/day -43.84  moved 2295
+    ep  2800  eps 0.05  val unmet 0.0130  val reward/day -44.48  moved 2395
+    ep  2900  eps 0.05  val unmet 0.0129  val reward/day -41.71  moved 1830
+    ep  3000  eps 0.05  val unmet 0.0130  val reward/day -43.58  moved 2155
+  val: unmet rate 0.0133  moved 1280  noop share 0.70  (3.0 min)
+
+DQN: 30 stations, features=full, move penalty 0.4, select by val_reward, seed 4
+    ep   100  eps 0.95  val unmet 0.0134  val reward/day -44.80  moved 2195
+    ep   200  eps 0.89  val unmet 0.0139  val reward/day -49.43  moved 2980
+    ep   300  eps 0.84  val unmet 0.0134  val reward/day -50.82  moved 3575
+    ep   400  eps 0.79  val unmet 0.0132  val reward/day -50.48  moved 3605
+    ep   500  eps 0.74  val unmet 0.0129  val reward/day -47.56  moved 3125
+    ep   600  eps 0.68  val unmet 0.0139  val reward/day -50.09  moved 3090
+    ep   700  eps 0.63  val unmet 0.0121  val reward/day -47.08  moved 3485
+    ep   800  eps 0.58  val unmet 0.0130  val reward/day -47.52  moved 3090
+    ep   900  eps 0.53  val unmet 0.0131  val reward/day -49.44  moved 3445
+    ep  1000  eps 0.47  val unmet 0.0142  val reward/day -45.37  moved 1895
+    ep  1100  eps 0.42  val unmet 0.0123  val reward/day -41.21  moved 2060
+    ep  1200  eps 0.37  val unmet 0.0136  val reward/day -48.09  moved 2855
+    ep  1300  eps 0.31  val unmet 0.0135  val reward/day -50.96  moved 3555
+    ep  1400  eps 0.26  val unmet 0.0142  val reward/day -50.42  moved 3005
+    ep  1500  eps 0.21  val unmet 0.0145  val reward/day -42.69  moved 1080
+    ep  1600  eps 0.16  val unmet 0.0139  val reward/day -43.63  moved 1675
+    ep  1700  eps 0.10  val unmet 0.0140  val reward/day -49.26  moved 2895
+    ep  1800  eps 0.05  val unmet 0.0131  val reward/day -46.52  moved 2765
+    ep  1900  eps 0.05  val unmet 0.0134  val reward/day -47.09  moved 2745
+    ep  2000  eps 0.05  val unmet 0.0140  val reward/day -45.46  moved 2015
+    ep  2100  eps 0.05  val unmet 0.0144  val reward/day -45.12  moved 1700
+    ep  2200  eps 0.05  val unmet 0.0135  val reward/day -40.78  moved 1250
+    ep  2300  eps 0.05  val unmet 0.0140  val reward/day -43.44  moved 1565
+    ep  2400  eps 0.05  val unmet 0.0125  val reward/day -47.10  moved 3275
+    ep  2500  eps 0.05  val unmet 0.0128  val reward/day -46.90  moved 3065
+    ep  2600  eps 0.05  val unmet 0.0129  val reward/day -48.10  moved 3235
+    ep  2700  eps 0.05  val unmet 0.0133  val reward/day -40.88  moved 1390
+    ep  2800  eps 0.05  val unmet 0.0136  val reward/day -46.09  moved 2385
+    ep  2900  eps 0.05  val unmet 0.0126  val reward/day -44.68  moved 2640
+    ep  3000  eps 0.05  val unmet 0.0131  val reward/day -45.49  moved 2580
+  val: unmet rate 0.0135  moved 1250  noop share 0.71  (2.3 min)
+
+Results saved to C:\Users\berge\Downloads\bikerl_midway\bikerl\results\runs.csv
+=== exit 0  2026-12-07T16:43:46
